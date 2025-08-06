@@ -1,0 +1,50 @@
+body {
+  margin: 0;
+
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-family: cursive;
+}
+
+code {
+  font-family: cursive;
+}
+
+.main {
+  background-image: url(https://media.istockphoto.com/id/1320162065/vector/blood-cells-red-erythrocytes.jpg?s=612x612&w=0&k=20&c=rX8kGwiOsHW-V-BOal3Cf6ADKdjx_U5snDdykya0jbs=);
+  height: 100vh;
+  background-repeat: no-repeat;
+  background-size: cover;
+  margin: auto;
+  padding: 10px;
+  align-items: center;
+  color: white;
+  font-family: cursive;
+}
+
+.about {
+  background-image: url(https://williamsinstitute.law.ucla.edu/wp-content/uploads/WI-health_03b_s.jpg);
+  height: 100vh;
+  background-repeat: no-repeat;
+  background-size: cover;
+  margin: auto;
+  padding: 10px;
+  align-items: center;
+  font-family: cursive;
+}
+
+.register {
+  background-image: url(https://t3.ftcdn.net/jpg/05/04/36/84/360_F_504368477_XGrt6brpAmFWPfjWGnPJD9bLU6Gi35yG.jpg);
+  height: 100vh;
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding: "20px";
+  font-family: cursive;
+}
+
+.slides {
+  text-align: center;
+  align-items: center;
+  margin: auto;
+  padding: 20px;
+}
